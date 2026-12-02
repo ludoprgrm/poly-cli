@@ -1,0 +1,13 @@
+[package]
+name = "poly-cli"
+version = "0.1.0"
+edition = "2021"
+description = "A simple program to compute serial numbers for a given software identified by a given string with an expiration date."
+homepage = "http://www.helve.fr/"
+repository = "https://github.com/ludoprgrm/poly-cli"
+readme = "readme.txt"
+license = "MIT OR Apache-2.0"
+
+[dependencies]
+poly-generator = { path = "../poly-generator", version = "0.1.0" }
+poly-verifier = { path = "../poly-verifier" , version = "0.1.0"}
